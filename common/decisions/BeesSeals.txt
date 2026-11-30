@@ -1,34 +1,61 @@
 BeesSeals_category = {
 	icon = generic_political_actions
-	
+
+	# МИРНОЕ ОБЪЕДИНЕНИЕ (ПЧЕЛЫ)
 	BEE_peaceful_unification = {
 		icon = generic_political_actions
-		available = {
-			tag = BEE
-			controls_state = 276 # Порт-Элизабет
-			# Требуем, чтобы у нас было больше дивизий, чем у Тюленей (чтобы ИИ согласился)
-			num_divisions > 10
-		}
+		visible = { has_completed_focus = BEE_unite_seals }
+		available = { tag = BEE controls_state = 276 num_divisions > 5 }
 		cost = 150
 		days_remove = 60
 		fire_only_once = yes
-		complete_effect = {
-			country_event = bees_seals.form_union_event
-		}
+		complete_effect = { country_event = bees_seals.form_union_event }
 	}
-	
+
+	# МИРНОЕ ОБЪЕДИНЕНИЕ (ТЮЛЕНИ)
 	SEA_peaceful_unification = {
 		icon = generic_political_actions
-		available = {
-			tag = SEA
-			controls_state = 278 # Претория
-			num_divisions > 10
-		}
+		visible = { has_completed_focus = SEA_unite_bees }
+		available = { tag = SEA controls_state = 278 num_divisions > 5 }
 		cost = 150
 		days_remove = 60
 		fire_only_once = yes
+		complete_effect = { country_event = bees_seals.form_union_event }
+	}
+
+	# 100-ЛЕТНЯЯ АРЕНДА (ПЧЕЛЫ)
+	BEE_colonial_purchase = {
+		icon = generic_political_actions
+		visible = { has_completed_focus = BEE_diplomatic_hive }
+		available = { tag = BEE }
+		cost = 100
+		days_remove = 10
+		fire_only_once = yes
 		complete_effect = {
-			country_event = bees_seals.form_union_event
+			ENG = { transfer_state = 315 }
+			FRA = { transfer_state = 717 }
+			POR = { transfer_state = 730 }
+			BEL = { transfer_state = 718 }
+			SPR = { transfer_state = 685 }
+			country_event = bees_seals.purchase_event
+		}
+	}
+
+	# 100-ЛЕТНЯЯ АРЕНДА (ТЮЛЕНИ)
+	SEA_colonial_lease = {
+		icon = generic_political_actions
+		visible = { has_completed_focus = SEA_diplomatic_treaty }
+		available = { tag = SEA }
+		cost = 100
+		days_remove = 10
+		fire_only_once = yes
+		complete_effect = {
+			ENG = { transfer_state = 315 }
+			FRA = { transfer_state = 717 }
+			POR = { transfer_state = 732 }
+			BEL = { transfer_state = 718 }
+			SPR = { transfer_state = 686 }
+			country_event = bees_seals.purchase_event
 		}
 	}
 }
