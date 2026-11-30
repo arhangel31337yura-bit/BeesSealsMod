@@ -1,13 +1,21 @@
 ideas = {
 	country = {
+		seal_slumber = {
+			picture = generic_political_action
+			modifier = {
+				construction_speed = -0.25
+				war_support_factor = -0.20
+			}
+			allowed = { always = yes }
+			available = { always = yes }
+			removal_cost = -1
+		}
 		seal_navy = {
 			picture = generic_navy
 			modifier = {
 				naval_capacity = 0.15
 				ship_attack_factor = 0.10
 			}
-			allowed = { always = yes }
-			available = { always = yes }
 		}
 		seal_cold = {
 			picture = generic_army
