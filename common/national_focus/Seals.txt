@@ -11,29 +11,30 @@ focus_tree = {
 	default = no
 	reset_on_civilwar = no
 	
+	# === ВЕТКА ПОЛИТИКИ И ВОССТАНОВЛЕНИЯ ===
 	focus = {
-		id = SEA_naval_power
-		icon = generic_navy
+		id = SEA_wake_pod
+		icon = generic_political_action
 		x = 0
 		y = 0
 		cost = 10
-		available = { always = yes }
 		completion_reward = {
-			add_ideas = seal_navy
-			276 = { add_extra_state_shared_building_slots = 1 }
+			remove_ideas = seal_slumber
+			add_political_power = 50
 		}
 	}
 	
 	focus = {
-		id = SEA_cold_adaptation
-		icon = generic_army
-		x = 1
-		y = 0
+		id = SEA_parliament
+		icon = generic_political_action
+		x = 0
+		y = 1
+		prerequisite = { focus = SEA_wake_pod }
 		cost = 10
-		prerequisite = { focus = SEA_naval_power }
 		completion_reward = {
-			add_ideas = seal_cold
-			army_experience = 50
+			add_stability = 0.10
+			add_political_power = 50
+			add_ideas = seal_navy
 		}
 	}
 	
@@ -42,13 +43,102 @@ focus_tree = {
 		icon = generic_political_action
 		x = 0
 		y = 2
+		prerequisite = { focus = SEA_parliament }
 		cost = 10
-		prerequisite = { focus = SEA_cold_adaptation }
-		available = {
-			controls_state = 278
-		}
+		available = { controls_state = 278 }
 		completion_reward = {
-			country_event = bees_seals.unification_event
+			create_wargoal = { type = annex_everything target = BEE }
+			activate_decision = SEA_peaceful_unification
+		}
+	}
+
+	# === ВЕТКА ПРОМЫШЛЕННОСТИ ===
+	focus = {
+		id = SEA_industry_1
+		icon = generic_industry
+		x = 2
+		y = 0
+		cost = 10
+		completion_reward = {
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = infrastructure level = 2 instant = yes }
+		}
+	}
+	
+	focus = {
+		id = SEA_industry_2
+		icon = generic_industry
+		x = 2
+		y = 1
+		prerequisite = { focus = SEA_industry_1 }
+		cost = 10
+		completion_reward = {
+			add_tech_bonus = { name = construction_bonus bonus = 0.5 uses = 1 category = construction }
+		}
+	}
+
+	# === ВЕТКА АРМИИ ===
+	focus = {
+		id = SEA_army_1
+		icon = generic_army
+		x = 4
+		y = 0
+		cost = 10
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = infantry_bonus bonus = 0.5 uses = 1 category = infantry }
+		}
+	}
+	
+	focus = {
+		id = SEA_army_2
+		icon = generic_army
+		x = 4
+		y = 1
+		prerequisite = { focus = SEA_army_1 }
+		cost = 10
+		completion_reward = {
+			add_ideas = seal_cold
+			army_experience = 50
+		}
+	}
+
+	# === ВЕТКА АВИАЦИИ ===
+	focus = {
+		id = SEA_air_1
+		icon = generic_air
+		x = 6
+		y = 0
+		cost = 10
+		completion_reward = {
+			air_experience = 25
+			add_tech_bonus = { name = air_bonus bonus = 0.5 uses = 1 category = air_equipment }
+		}
+	}
+
+	# === ВЕТКА ФЛОТА ===
+	focus = {
+		id = SEA_navy_1
+		icon = generic_navy
+		x = 8
+		y = 0
+		cost = 10
+		completion_reward = {
+			navy_experience = 50
+			add_tech_bonus = { name = naval_bonus bonus = 0.5 uses = 1 category = naval_equipment }
+		}
+	}
+	
+	focus = {
+		id = SEA_navy_2
+		icon = generic_navy
+		x = 8
+		y = 1
+		prerequisite = { focus = SEA_navy_1 }
+		cost = 10
+		completion_reward = {
+			navy_experience = 50
+			add_ideas = seal_navy
 		}
 	}
 }
