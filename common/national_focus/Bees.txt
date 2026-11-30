@@ -1,0 +1,54 @@
+focus_tree = {
+	id = bee_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = BEE
+		}
+	}
+	
+	default = no
+	reset_on_civilwar = no
+	
+	focus = {
+		id = BEE_swarm_industry
+		icon = generic_industry
+		x = 0
+		y = 0
+		cost = 10
+		available = { always = yes }
+		completion_reward = {
+			add_ideas = bee_swarm
+			375 = { add_extra_state_shared_building_slots = 1 }
+		}
+	}
+	
+	focus = {
+		id = BEE_air_force
+		icon = generic_air
+		x = 1
+		y = 0
+		cost = 10
+		prerequisite = { focus = BEE_swarm_industry }
+		completion_reward = {
+			add_ideas = bee_airforce
+			air_experience = 50
+		}
+	}
+	
+	focus = {
+		id = BEE_unite_seals
+		icon = generic_political_action
+		x = 0
+		y = 2
+		cost = 10
+		prerequisite = { focus = BEE_air_force }
+		available = {
+			controls_state = 276
+		}
+		completion_reward = {
+			country_event = bees_seals.unification_event
+		}
+	}
+}
