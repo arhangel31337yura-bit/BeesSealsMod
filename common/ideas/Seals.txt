@@ -24,5 +24,12 @@ ideas = {
 				army_defence_factor = 0.10
 			}
 		}
+		paying_lease = {
+			picture = generic_industrial
+			modifier = {
+				consumer_goods_factor = 0.05
+				industrial_capacity_factory = -0.05
+			}
+		}
 	}
 }
