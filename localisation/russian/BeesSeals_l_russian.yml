@@ -1,0 +1,50 @@
+l_russian:
+ bees_seals.unification_event.title: "Объединение Южной Африки"
+ bees_seals.unification_event.desc: "Мутировавшие пчелы и тюлени наконец-то поняли, что вместе они сильнее. Переговоры идут полным ходом."
+ bees_seals.unification_event.a: "Создать Пчело-тюленье государство!"
+ 
+ BEE: "Пчелиный Улей"
+ BEE_DEF: "Пчелиного Улья"
+ BEE_ADJ: "Пчелиный"
+ 
+ SEA: "Тюлений Союз"
+ SEA_DEF: "Тюленьего Союза"
+ SEA_ADJ: "Тюлений"
+ 
+ bee_swarm: "Пчелиный рое"
+ bee_swarm_desc: "Наши фабрики работают как один гигантский улей."
+ 
+ bee_airforce: "Воздушный рой"
+ bee_airforce_desc: "Наши летающие воины контролируют небо."
+ 
+ seal_navy: "Флот Тюленей"
+ seal_navy_desc: "Мы — хозяева морей и океанов."
+ 
+ seal_cold: "Холодоустойчивость"
+ seal_cold_desc: "Наши тела привыкли к любым температурам."
+ 
+ BEE_swarm_industry: "Индустриализация Улья"
+ BEE_swarm_industry_desc: "Строим фабрики, которые работают как соты."
+ 
+ BEE_air_force: "Воздушные Силы"
+ BEE_air_force_desc: "Развиваем авиацию для господства в воздухе."
+ 
+ BEE_unite_seals: "Объединить Тюленей"
+ BEE_unite_seals_desc: "Пришло время объединить Южную Африку под началом Улья."
+ 
+ SEA_naval_power: "Морское Могущество"
+ SEA_naval_power_desc: "Строим флот, чтобы доминировать на море."
+ 
+ SEA_cold_adaptation: "Адаптация к Холоду"
+ SEA_cold_adaptation_desc: "Укрепляем армию и учимся выживать в любых условиях."
+ 
+ SEA_unite_bees: "Объединить Пчел"
+ SEA_unite_bees_desc: "Тюлени предлагают пчелам союз. Вместе мы — сила."
+ 
+ BeesSeals_category: "Пчелино-Тюленьи Решения"
+ 
+ unite_with_seals: "Объединиться с Тюленями"
+ unite_with_seals_desc: "Начать переговоры об объединении с Тюленями."
+ 
+ unite_with_bees: "Объединиться с Пчелами"
+ unite_with_bees_desc: "Начать переговоры об объединении с Пчелами."
