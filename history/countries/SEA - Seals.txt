@@ -9,6 +9,5 @@ set_technology = {
 }
 
 add_ideas = {
-	seal_navy
-	seal_cold
+	seal_slumber
 }
