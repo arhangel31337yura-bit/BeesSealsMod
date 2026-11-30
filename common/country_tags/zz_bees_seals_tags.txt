@@ -1,0 +1,3 @@
+BEE = "countries/Bees.txt"
+SEA = "countries/Seals.txt"
+BSE = "countries/BSE.txt"
