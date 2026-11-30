@@ -37,18 +37,20 @@ focus_tree = {
 		}
 	}
 	
-	focus = {
+		focus = {
 		id = BEE_unite_seals
 		icon = generic_political_action
 		x = 0
 		y = 2
 		cost = 10
 		prerequisite = { focus = BEE_air_force }
-		available = {
-			controls_state = 276
-		}
 		completion_reward = {
-			country_event = bees_seals.unification_event
+			# Даем повод для войны на Тюленей (если хотим завоевать)
+			create_wargoal = {
+				type = annex_everything
+				target = SEA
+			}
+			# И добавляем решение на мирное объединение
+			activate_decision = BEE_peaceful_unification
 		}
 	}
-}
