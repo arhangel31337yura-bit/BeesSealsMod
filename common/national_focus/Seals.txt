@@ -1,0 +1,54 @@
+focus_tree = {
+	id = seal_focus
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SEA
+		}
+	}
+	
+	default = no
+	reset_on_civilwar = no
+	
+	focus = {
+		id = SEA_naval_power
+		icon = generic_navy
+		x = 0
+		y = 0
+		cost = 10
+		available = { always = yes }
+		completion_reward = {
+			add_ideas = seal_navy
+			276 = { add_extra_state_shared_building_slots = 1 }
+		}
+	}
+	
+	focus = {
+		id = SEA_cold_adaptation
+		icon = generic_army
+		x = 1
+		y = 0
+		cost = 10
+		prerequisite = { focus = SEA_naval_power }
+		completion_reward = {
+			add_ideas = seal_cold
+			army_experience = 50
+		}
+	}
+	
+	focus = {
+		id = SEA_unite_bees
+		icon = generic_political_action
+		x = 0
+		y = 2
+		cost = 10
+		prerequisite = { focus = SEA_cold_adaptation }
+		available = {
+			controls_state = 278
+		}
+		completion_reward = {
+			country_event = bees_seals.unification_event
+		}
+	}
+}
