@@ -1,13 +1,21 @@
 ideas = {
 	country = {
+		bee_chaos = {
+			picture = generic_political_action
+			modifier = {
+				industrial_capacity_factory = -0.25
+				stability_factor = -0.20
+			}
+			allowed = { always = yes }
+			available = { always = yes }
+			removal_cost = -1
+		}
 		bee_swarm = {
 			picture = generic_industrial
 			modifier = {
 				industrial_capacity_factory = 0.10
 				army_attack_factor = 0.05
 			}
-			allowed = { always = yes }
-			available = { always = yes }
 		}
 		bee_airforce = {
 			picture = generic_air
