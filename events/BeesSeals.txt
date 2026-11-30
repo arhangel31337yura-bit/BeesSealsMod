@@ -1,16 +1,26 @@
 add_namespace = bees_seals
 
+# Событие принудительного объединения
 country_event = {
-	id = bees_seals.unification_event
-	title = bees_seals.unification_event.title
-	desc = bees_seals.unification_event.desc
+	id = bees_seals.form_union_event
+	title = bees_seals.form_union_event.title
+	desc = bees_seals.form_union_event.desc
 	picture = GFX_evt_political_meeting
 	
 	is_triggered_only = yes
 	
 	option = {
-		name = bees_seals.unification_event.a
-		add_political_power = 100
-		add_stability = 0.10
+		name = bees_seals.form_union_event.a
+		# Меняем тег страны на BSE
+		change_tag = BSE
+		# Присоединяем территории (провинции Тюленей/Пчел)
+		annex_country = {
+			target = SEA
+			transfer_troops = yes
+		}
+		add_state_core = 276
+		add_state_core = 278
+		add_political_power = 150
+		add_stability = 0.20
 	}
 }
