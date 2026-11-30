@@ -1,0 +1,14 @@
+capital = 278
+set_research_slots = 2
+set_stability = 0.5
+set_war_support = 0.6
+
+set_technology = {
+	infantry_weapons = 1
+	basic_machine_tools = 1
+}
+
+add_ideas = {
+	bee_swarm
+	bee_airforce
+}
