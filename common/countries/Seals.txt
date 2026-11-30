@@ -1,0 +1,2 @@
+graphical_culture = western_european
+color = { 100 150 200 }
