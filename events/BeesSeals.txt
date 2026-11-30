@@ -1,0 +1,16 @@
+add_namespace = bees_seals
+
+country_event = {
+	id = bees_seals.unification_event
+	title = bees_seals.unification_event.title
+	desc = bees_seals.unification_event.desc
+	picture = GFX_evt_political_meeting
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = bees_seals.unification_event.a
+		add_political_power = 100
+		add_stability = 0.10
+	}
+}
