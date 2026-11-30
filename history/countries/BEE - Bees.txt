@@ -9,6 +9,5 @@ set_technology = {
 }
 
 add_ideas = {
-	bee_swarm
-	bee_airforce
+	bee_chaos
 }
