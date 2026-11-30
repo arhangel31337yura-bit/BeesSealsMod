@@ -1,0 +1,20 @@
+ideas = {
+	country = {
+		bee_swarm = {
+			picture = generic_industrial
+			modifier = {
+				industrial_capacity_factory = 0.10
+				army_attack_factor = 0.05
+			}
+			allowed = { always = yes }
+			available = { always = yes }
+		}
+		bee_airforce = {
+			picture = generic_air
+			modifier = {
+				air_superiority = 0.15
+				air_agility_factor = 0.10
+			}
+		}
+	}
+}
