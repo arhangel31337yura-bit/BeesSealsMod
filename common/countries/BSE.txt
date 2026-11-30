@@ -1,0 +1,2 @@
+graphical_culture = western_european
+color = { 150 100 200 } # Фиолетово-золотой (смесь пчел и тюленей)
