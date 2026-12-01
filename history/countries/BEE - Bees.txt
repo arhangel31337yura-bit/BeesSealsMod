@@ -10,4 +10,5 @@ set_technology = {
 
 add_ideas = {
 	bee_chaos
+	mutant_isolation
 }
