@@ -1,16 +1,9 @@
 focus_tree = {
 	id = bee_focus
-	country = {
-		factor = 0
-		modifier = {
-			add = 10
-			tag = BEE
-		}
-	}
+	country = { factor = 0 modifier = { add = 10 tag = BEE } }
 	default = no
 	reset_on_civilwar = no
 	
-	# ПОЛИТИКА
 	focus = {
 		id = BEE_restore_hive
 		icon = generic_political_action
@@ -41,28 +34,26 @@ focus_tree = {
 			activate_decision = BEE_peaceful_unification
 		}
 	}
-		focus = {
+	focus = {
 		id = BEE_diplomatic_hive
 		icon = generic_political_action
 		x = 1
 		y = 2
 		prerequisite = { focus = BEE_centralize_queen }
 		cost = 10
-		completion_reward = { 
-			add_political_power = 100 
-			add_ideas = paying_lease  # <--- ВОТ ОНА
-			country_event = bees_seals.lease_event 
-		}
+		completion_reward = { add_political_power = 100 add_ideas = paying_lease country_event = bees_seals.lease_event }
 	}
 
-	# ПРОМЫШЛЕННОСТЬ
 	focus = {
 		id = BEE_industry_1
 		icon = generic_industry
 		x = 2
 		y = 0
 		cost = 10
-		completion_reward = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant = yes } }
+		completion_reward = { 
+			278 = { add_extra_state_shared_building_slots = 2 } # Указали конкретный штат
+			add_building_construction = { type = industrial_complex level = 2 instant_build = yes } 
+		}
 	}
 	focus = {
 		id = BEE_industry_2
@@ -74,14 +65,13 @@ focus_tree = {
 		completion_reward = { add_tech_bonus = { name = industrial_bonus bonus = 0.5 uses = 1 category = industry } }
 	}
 
-	# АРМИЯ
 	focus = {
 		id = BEE_army_1
 		icon = generic_army
 		x = 4
 		y = 0
 		cost = 10
-		completion_reward = { army_experience = 25 add_tech_bonus = { name = infantry_bonus bonus = 0.5 uses = 1 category = infantry } }
+		completion_reward = { army_experience = 25 add_tech_bonus = { name = infantry_bonus bonus = 0.5 uses = 1 category = infantry_weapons } } # Исправлена категория
 	}
 	focus = {
 		id = BEE_army_2
@@ -93,7 +83,6 @@ focus_tree = {
 		completion_reward = { army_experience = 50 }
 	}
 
-	# АВИАЦИЯ
 	focus = {
 		id = BEE_air_1
 		icon = generic_air
@@ -112,7 +101,6 @@ focus_tree = {
 		completion_reward = { add_ideas = bee_airforce air_experience = 50 }
 	}
 
-	# ФЛОТ
 	focus = {
 		id = BEE_navy_1
 		icon = generic_navy
