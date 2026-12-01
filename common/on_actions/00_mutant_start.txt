@@ -1,0 +1,29 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			# Отдаем Пчелам северные штаты (Трансвааль и Оранжевая республика)
+			BEE = {
+				transfer_state = 275
+				transfer_state = 278
+				add_state_core = 275
+				add_state_core = 278
+			}
+			
+			# Отдаем Тюленям южные штаты (Капская провинция и Наталь)
+			SEA = {
+				transfer_state = 276
+				transfer_state = 277
+				add_state_core = 276
+				add_state_core = 277
+			}
+			
+			# Забираем эти штаты у ЮАР (чтобы не было дубляжа)
+			SAF = {
+				remove_state_core = 275
+				remove_state_core = 276
+				remove_state_core = 277
+				remove_state_core = 278
+			}
+		}
+	}
+}
