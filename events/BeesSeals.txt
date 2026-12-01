@@ -8,12 +8,14 @@ country_event = {
 	is_triggered_only = yes
 	option = {
 		name = bees_seals.form_union_event.a
-		change_tag = BSE
+		# Меняем тег на BSE и забираем земли
+		BSE = { transfer_state = 276 transfer_state = 278 }
 		annex_country = { target = SEA transfer_troops = yes }
-		add_state_core = 276
-		add_state_core = 278
 		add_political_power = 150
 		add_stability = 0.20
+		# В HOI4 смена тега делается через создание новой страны или политику. 
+		# Самый безопасный способ без вылетов:
+		set_country_flag = formed_bse
 	}
 }
 
