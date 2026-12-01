@@ -41,14 +41,18 @@ focus_tree = {
 			activate_decision = BEE_peaceful_unification
 		}
 	}
-	focus = {
+		focus = {
 		id = BEE_diplomatic_hive
 		icon = generic_political_action
 		x = 1
 		y = 2
 		prerequisite = { focus = BEE_centralize_queen }
 		cost = 10
-		completion_reward = { add_political_power = 100 add_ideas = paying_lease country_event = bees_seals.lease_event }
+		completion_reward = { 
+			add_political_power = 100 
+			add_ideas = paying_lease  # <--- ВОТ ОНА
+			country_event = bees_seals.lease_event 
+		}
 	}
 
 	# ПРОМЫШЛЕННОСТЬ
