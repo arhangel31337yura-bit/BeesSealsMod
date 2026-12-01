@@ -1,7 +1,6 @@
 BeesSeals_category = {
 	icon = generic_political_actions
-
-	# МИРНОЕ ОБЪЕДИНЕНИЕ (ПЧЕЛЫ)
+	
 	BEE_peaceful_unification = {
 		icon = generic_political_actions
 		visible = { has_completed_focus = BEE_unite_seals }
@@ -12,7 +11,6 @@ BeesSeals_category = {
 		complete_effect = { country_event = bees_seals.form_union_event }
 	}
 
-	# МИРНОЕ ОБЪЕДИНЕНИЕ (ТЮЛЕНИ)
 	SEA_peaceful_unification = {
 		icon = generic_political_actions
 		visible = { has_completed_focus = SEA_unite_bees }
@@ -23,7 +21,6 @@ BeesSeals_category = {
 		complete_effect = { country_event = bees_seals.form_union_event }
 	}
 
-	# 100-ЛЕТНЯЯ АРЕНДА (ПЧЕЛЫ)
 	BEE_colonial_purchase = {
 		icon = generic_political_actions
 		visible = { has_completed_focus = BEE_diplomatic_hive }
@@ -41,7 +38,6 @@ BeesSeals_category = {
 		}
 	}
 
-	# 100-ЛЕТНЯЯ АРЕНДА (ТЮЛЕНИ)
 	SEA_colonial_lease = {
 		icon = generic_political_actions
 		visible = { has_completed_focus = SEA_diplomatic_treaty }
