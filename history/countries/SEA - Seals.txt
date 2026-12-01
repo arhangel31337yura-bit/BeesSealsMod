@@ -10,4 +10,5 @@ set_technology = {
 
 add_ideas = {
 	seal_slumber
+	mutant_isolation
 }
