@@ -1,0 +1,50 @@
+ideas = {
+	country = {
+		# Общий дебафф для обоих (чтобы не было дубликата)
+		paying_lease = {
+			picture = generic_industrial
+			modifier = {
+				consumer_goods_factor = 0.05
+				industrial_capacity_factory = -0.05
+			}
+		}
+
+		# Пчелы
+		bee_chaos = {
+			picture = generic_political_action
+			modifier = { industrial_capacity_factory = -0.25 stability_factor = -0.20 }
+			allowed = { always = yes }
+			available = { always = yes }
+		}
+		bee_swarm = {
+			picture = generic_industrial
+			modifier = { industrial_capacity_factory = 0.10 army_attack_factor = 0.05 }
+		}
+		bee_airforce = {
+			picture = generic_air
+			modifier = { air_attack_factor = 0.15 air_agility_factor = 0.10 } # Исправлен air_superiority
+		}
+
+		# Тюлени
+		seal_slumber = {
+			picture = generic_political_action
+			modifier = { production_speed_buildings_factor = -0.25 war_support_factor = -0.20 } # Исправлен construction_speed
+			allowed = { always = yes }
+			available = { always = yes }
+		}
+		seal_navy = {
+			picture = generic_navy
+			modifier = { naval_factory_output = 0.15 naval_attack_factor = 0.10 } # Исправлены naval_capacity и ship_attack_factor
+		}
+		seal_cold = {
+			picture = generic_army
+			modifier = { attrition = -0.10 army_defence_factor = 0.10 }
+		}
+		
+		# Защита от Англии и Франции (о ней ругалась игра)
+		mutant_isolation = {
+			picture = generic_political_action
+			modifier = { justify_wargoal_time = 1.0 defence = 0.5 }
+		}
+	}
+}
